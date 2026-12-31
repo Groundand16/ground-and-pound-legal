@@ -25,7 +25,7 @@ main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
 h1 { font-size: 30px; line-height: 1.2; margin: 0; text-transform: uppercase; }
 h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--border); }
 .updated { color: var(--muted); font-size: 13px; margin: 8px 0 24px; }
-a { color: var(--accent); }
+a { color: var(--accent); overflow-wrap: anywhere; }
 ul, ol { padding-left: 20px; }
 li { margin: 4px 0; }
 table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
@@ -39,7 +39,7 @@ td:first-child { width: 38%; font-weight: 600; }
 <main>
 <p class="kicker">GROUND &amp; POUND</p>
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : 28 novembre 2026</p>
+<p class="updated">Dernière mise à jour : 31 décembre 2026</p>
 
 <p>Cette page explique quelles données l'application Ground &amp; Pound collecte, pourquoi, avec qui elles sont partagées et comment exercer tes droits. On collecte le strict nécessaire pour faire fonctionner l'appli : pas de publicité, pas de revente de données, pas d'outil de suivi publicitaire.</p>
 
@@ -55,9 +55,11 @@ Contact : <a href="mailto:groundandpound1973@gmail.com">groundandpound1973@gmail
 <tr><td>Photo de profil (facultative)</td><td>L'afficher sur ton profil et auprès des autres utilisateurs. Seule la photo que tu choisis nous est envoyée, réduite et sans ses informations cachées (lieu, appareil).</td></tr>
 <tr><td>Combattant favori</td><td>L'afficher sur ton profil et t'envoyer ses actus en notification, si tu les as acceptées.</td></tr>
 <tr><td>Organisations suivies</td><td>Mettre leurs événements et classements en avant, et t'envoyer leurs actus en notification si tu les as acceptées, y compris après une déconnexion ou sur un autre téléphone.</td></tr>
+<tr><td>Langue de l'appli</td><td>Afficher l'appli, ses e-mails et ses notifications dans ta langue. Elle est enregistrée sur ton compte et avec l'adresse de notification de ton téléphone.</td></tr>
 <tr><td>Adresse de notification de ton téléphone</td><td>T'envoyer les actus de tes favoris, seulement si tu as accepté les notifications. Si tu les acceptes en posant ton premier rappel de combat, un message te le signale aussitôt et te permet de refuser les actus. On garde aussi la liste des articles déjà envoyés, pour ne pas te les renvoyer. Tu peux les couper à tout moment : Profil → Paramètres.</td></tr>
-<tr><td>Pronostics</td><td>Enregistrer tes choix, calculer ta précision, ta série et ton grade, établir les classements des ligues, et la répartition anonyme des pronostics de la communauté.</td></tr>
-<tr><td>Ligues (nom, membres, code du lien d'invitation)</td><td>Les classements entre les membres de chaque ligue. Toute personne à qui un membre envoie le lien peut rejoindre la ligue.</td></tr>
+<tr><td>Pronostics (vainqueur et, si tu veux, type de victoire)</td><td>Enregistrer tes choix, calculer tes points, ta précision, ta série et ton grade, établir les classements des ligues, et la répartition anonyme des pronostics de la communauté.</td></tr>
+<tr><td>Réglages de confidentialité (ligue G&amp;P Monde, masquer mes pronostics en cours)</td><td>Appliquer tes choix sur qui voit ton profil et tes pronostics, et à quel moment.</td></tr>
+<tr><td>Ligues (nom, organisations retenues, membres, code du lien d'invitation)</td><td>Les classements entre les membres de chaque ligue. Toute personne à qui un membre envoie le lien peut rejoindre la ligue.</td></tr>
 <tr><td>Liste d'amis et demandes d'amis, code de ton lien d'invitation</td><td>Le classement entre amis. Toute personne à qui tu envoies ton lien peut devenir ton ami en le touchant.</td></tr>
 <tr><td>Signalements et utilisateurs bloqués</td><td>Protéger les utilisateurs : examiner les contenus signalés, et ne plus vous montrer l'un à l'autre.</td></tr>
 <tr><td>Rapports de plantage (type de téléphone, version, endroit du problème)</td><td>Corriger l'appli quand elle plante. Ils ne contiennent ni ton e-mail, ni ton pseudo, ni l'identifiant de ton compte.</td></tr>
@@ -67,12 +69,12 @@ Contact : <a href="mailto:groundandpound1973@gmail.com">groundandpound1973@gmail
 <p>On ne collecte pas ta localisation, le carnet d'adresses de ton téléphone, tes autres photos ni ton identifiant publicitaire.</p>
 
 <h2>3. Base légale</h2>
-<p>Ces données sont nécessaires à l'exécution du service que tu demandes en créant un compte (article 6.1.b du RGPD). Sans elles, l'appli ne peut pas fonctionner. Les journaux techniques, les rapports de plantage et les signalements reposent sur notre intérêt légitime à sécuriser et améliorer le service (article 6.1.f du RGPD). La photo de profil et les notifications reposent sur ton accord, que tu peux retirer à tout moment depuis ton profil (article 6.1.a du RGPD).</p>
+<p>Les éditeurs étant établis en France, le RGPD s'applique à tous les utilisateurs, où qu'ils vivent. Ces données sont nécessaires à l'exécution du service que tu demandes en créant un compte (article 6.1.b du RGPD). Sans elles, l'appli ne peut pas fonctionner. Les journaux techniques, les rapports de plantage et les signalements reposent sur notre intérêt légitime à sécuriser et améliorer le service (article 6.1.f du RGPD). La photo de profil et les notifications reposent sur ton accord, que tu peux retirer à tout moment depuis ton profil (article 6.1.a du RGPD).</p>
 
 <h2>4. Qui voit quoi</h2>
 <ul>
 <li><strong>Les autres utilisateurs connectés</strong> peuvent trouver ton pseudo et ta photo dans la recherche d'amis, sauf ceux que tu as bloqués. Une photo de profil est accessible par son adresse internet. Le reste de ton profil (combattant favori, date d'inscription) n'est pas affiché aux autres dans l'appli, mais leur reste techniquement accessible.</li>
-<li><strong>Tes amis et les membres de tes ligues</strong> voient ton pseudo, ta photo, ton grade, tes statistiques (nombre de pronostics, pronostics justes, précision, série) et l'historique de tes pronostics. Pour un combat qui n'a pas encore commencé, ton choix reste secret : il n'apparaît qu'une fois le combat commencé.</li>
+<li><strong>Tes amis et les membres de tes ligues</strong> voient ton pseudo, ta photo, ton grade, tes statistiques (points, nombre de pronostics, pronostics justes, précision, série) et l'historique de tes pronostics. Pour un combat qui n'a pas encore commencé, ton choix reste secret : il n'apparaît qu'une fois le combat commencé, ou une fois l'événement terminé si tu as activé « Masquer mes pronostics en cours » (Profil → Paramètres).</li>
 <li><strong>Ligue G&amp;P Monde</strong> : si tu as au moins 10 combats terminés et que tu fais partie des 100 meilleurs, tout utilisateur connecté voit les mêmes informations que tes amis. Tu peux en sortir à tout moment : Profil → Paramètres → Ligue G&amp;P Monde.</li>
 <li><strong>Tout le monde</strong> voit, sur chaque combat, la répartition globale des pronostics (par exemple 62 % / 38 %), sans aucun nom.</li>
 <li>Ton adresse e-mail n'est jamais montrée aux autres utilisateurs.</li>
@@ -86,7 +88,7 @@ Contact : <a href="mailto:groundandpound1973@gmail.com">groundandpound1973@gmail
 <li><strong>Functional Software, Inc.</strong> (Sentry), 45 Fremont Street, 8th Floor, San Francisco, CA 94105, États-Unis (rapports de plantage, stockés dans l'Union européenne, en Allemagne).</li>
 <li><strong>GitHub, Inc.</strong>, 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis (hébergement de ces pages et de la page des liens d'invitation) : aucune donnée de ton compte ne lui est transmise, hormis le code et le pseudo contenus dans l'adresse d'un lien d'invitation quand on l'ouvre.</li>
 </ul>
-<p>Les actualités, cartes de combats et classements viennent de sources publiques (médias MMA, sites des organisations). Les photos et logos affichés sont chargés directement depuis ces sites : comme pour toute image sur internet, ils peuvent voir l'adresse IP de ton téléphone. Les résumés d'articles sont rédigés par un service d'intelligence artificielle (Anthropic) à partir des articles publics uniquement : aucune donnée te concernant ne lui est transmise.</p>
+<p>Les actualités, cartes de combats et classements viennent de sources publiques (médias MMA, sites des organisations). Les photos et logos affichés sont chargés directement depuis ces sites : comme pour toute image sur internet, ils peuvent voir l'adresse IP de ton téléphone. Les résumés d'articles et les traductions des actualités et des fiches des combattants sont rédigés par un service d'intelligence artificielle (Anthropic) à partir de textes publics uniquement : aucune donnée te concernant ne lui est transmise. Les liens vers les articles et les vidéos (YouTube) s'ouvrent sur ces sites, qui appliquent leur propre politique de confidentialité.</p>
 
 <h2>6. Durée de conservation</h2>
 <p>Tes données sont conservées tant que tu utilises ton compte. Un compte qui n'a pas servi pendant 3 ans est supprimé, après un e-mail de prévenance. Quand ton compte est supprimé, tes données sont effacées immédiatement de la base (profil, photo, organisations suivies, pronostics, amis, ligues, notifications). Les ligues que tu as créées sont supprimées. Les rapports de plantage sont conservés 90 jours au plus, la liste des articles envoyés 30 jours. Elles peuvent subsister quelques jours dans les sauvegardes techniques de l'hébergeur, puis disparaissent. Les journaux techniques sont conservés quelques jours.</p>
@@ -95,24 +97,26 @@ Contact : <a href="mailto:groundandpound1973@gmail.com">groundandpound1973@gmail
 <p>Tu peux à tout moment accéder à tes données, les corriger, les supprimer, en demander une copie ou t'opposer à leur traitement :</p>
 <ul>
 <li>modifier ton pseudo ou ta photo : Profil ;</li>
-<li>couper les notifications ou sortir de la ligue G&amp;P Monde : Profil → Paramètres ;</li>
+<li>couper les notifications, masquer tes pronostics en cours ou sortir de la ligue G&amp;P Monde : Profil → Paramètres ;</li>
+<li>changer la langue de l'appli : Profil → Paramètres → Langue ;</li>
 <li>quitter une ligue : Profil → Classements, choisis la ligue, puis « Quitter » ;</li>
 <li>signaler ou bloquer un utilisateur : « ⋯ » à côté de son pseudo ;</li>
 <li>supprimer ton compte et toutes tes données : Profil → Supprimer mon compte (voir aussi la <a href="support.html">page support</a>) ;</li>
 <li>pour toute autre demande : <a href="mailto:groundandpound1973@gmail.com">groundandpound1973@gmail.com</a>, réponse sous 30 jours.</li>
 </ul>
-<p>Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+<p>Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>) ou à l'autorité de protection des données de ton pays.</p>
 
 <h2>8. Âge minimum</h2>
 <p>Ground &amp; Pound s'adresse aux personnes de 15 ans et plus.</p>
 
 <h2>9. Sécurité</h2>
-<p>Les échanges entre l'appli et nos serveurs sont chiffrés (HTTPS). Les règles de la section 4 sont appliquées directement par la base de données : aucun autre utilisateur ne peut modifier tes données ni lire ton e-mail, ton mot de passe ou tes pronostics.</p>
+<p>Les échanges entre l'appli et nos serveurs sont chiffrés (HTTPS). Les règles de la section 4 sont appliquées directement par la base de données : aucun autre utilisateur ne peut modifier tes données ni lire ton e-mail, ton mot de passe ou tes pronostics avant qu'ils soient dévoilés.</p>
 
 <h2>10. Modifications</h2>
 <p>Si cette politique change, la date en haut de page est mise à jour. En cas de changement important, on te prévient dans l'appli.</p>
 
 <p class="links"><a href="cgu.html">Conditions d'utilisation</a> · <a href="support.html">Support et suppression de compte</a></p>
+<p class="links" style="border-top: 0; margin-top: 8px;"><strong>Français</strong> · <a href="en/privacy.html" lang="en">English</a> · <a href="pt/privacy.html" lang="pt">Português</a> · <a href="es/privacy.html" lang="es">Español</a></p>
 </main>
 </body>
 </html>
